@@ -1,0 +1,118 @@
+frida -U -f com.android.vending -l ./modules/sniff_ids.js
+Spawned `com.android.vending`. Resuming main thread!
+
+=== ПОЛНЫЙ МОНИТОРИНГ ИДЕНТИФИКАТОРОВ ===
+
+[SERIAL] Build.SERIAL = unknown
+[BUILD] FINGERPRINT = samsung/a51nsser/a51:13/TP1A.220624.014/A515FXXU8HWI1:user/release-keys
+[BUILD] MODEL = SM-A515F
+[BUILD] BRAND = samsung
+[BUILD] DEVICE = a51
+[BUILD] PRODUCT = a51nsser
+[BUILD] MANUFACTURER = samsung
+[BUILD] HARDWARE = exynos9611
+[BUILD] BOARD = exynos9611
+[BUILD] DISPLAY = TP1A.220624.014.A515FXXU8HWI1
+[BUILD] HOST = VPHLR216
+[BUILD] BOOTLOADER = A515FXXU8HWI1
+[BUILD] TAGS = release-keys
+[BUILD] TYPE = user
+[BUILD] ID = TP1A.220624.014
+[BUILD] USER = dpi
+[BUILD] SUPPORTED_ABIS = arm64-v8a, armeabi-v7a, armeabi
+[BUILD] RADIO = A515FXXU8HWI1,A515FXXU8HWI1
+[BUILD] SDK_INT = 33
+[BUILD] RELEASE = 13
+[BUILD] SECURITY_PATCH = 2023-08-01
+[BUILD] INCREMENTAL = A515FXXU8HWI1
+[BUILD] CODENAME = REL
+
+=== Все хуки установлены, ждём вызовов... ===
+
+[ACCOUNTS] AccountManager.getAccounts() => 0 accounts
+[ACCOUNTS] AccountManager.getAccounts() => 0 accounts
+[SETTINGS_SECURE] getString(android_id) => c6acfa97b4b907b7
+[LOCALE] Locale.getDefault() => en_US
+[SYSPROP] SystemProperties.get(ro.build.type) => user
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(force_resizable_activities) => 0
+[SETTINGS_SECURE] getString(android_id) => c6acfa97b4b907b7
+[SETTINGS_GLOBAL] getString(sqlite_compatibility_wal_flags) =>
+[SETTINGS_GLOBAL] getString(device_provisioned) => 1
+[SETTINGS_GLOBAL] getString(device_provisioned) => 1
+[SYSPROP] SystemProperties.get(ro.boot.verifiedbootstate, ) => green
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[PACKAGES] getInstalledPackages(flags=1075838976) => 436 packages
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[SETTINGS_GLOBAL] getString(animator_duration_scale) => null
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SYSPROP] SystemProperties.get(persist.sys.timezone) => Europe/Moscow
+[TIMEZONE] TimeZone.getDefault() => Europe/Moscow
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(force_resizable_activities) => 0
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[IMEI] getImei(slot=2147483647) => 355203212969431
+[IMEI] getImei() => 355203212969431
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[PACKAGES] getInstallerPackageName(com.android.vending) => com.android.vending
+[JAVA_PROP] System.getProperty(http.agent) => Dalvik/2.1.0 (Linux; U; Android 13; SM-A515F Build/TP1A.220624.014)
+[SETTINGS_GLOBAL] getString(google_play_store_system_component_update) => null
+[PACKAGES] getInstallerPackageName(com.android.vending) => com.android.vending
+[IMEI] getImei(slot=2147483647) => 355203212969431
+[IMEI] getImei() => 355203212969431
+[SETTINGS_GLOBAL] getString(google_play_store_system_component_update) => null
+[JAVA_PROP] System.getProperty(os.arch) => aarch64
+[SETTINGS_GLOBAL] getString(install_non_market_apps) => 1
+[PACKAGES] getInstallerPackageName(com.android.vending) => com.android.vending
+[SYSPROP] SystemProperties.get(gsm.version.baseband) => A515FXXU8HWI1,A515FXXU8HWI1
+[JAVA_PROP] System.getProperty(http.agent) => Dalvik/2.1.0 (Linux; U; Android 13; SM-A515F Build/TP1A.220624.014)
+[PACKAGES] getInstalledPackages(flags=67109056) => 426 packages
+[PACKAGES] getInstalledPackages(flags=67109056) => 426 packages
+[SETTINGS_SECURE] getString(android_id) => c6acfa97b4b907b7
+[JAVA_PROP] System.getProperty(os.arch) => aarch64
+[PACKAGES] getInstalledPackages(flags=134218304) => 424 packages
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[ACCOUNTS] getAccountsByType(com.google) => 0 accounts
+[SERIAL] Build.getSerial() => R58NB0CH28D
+[KEYSTORE] KeyStore.getInstance(AndroidKeyStore)
+[JAVA_PROP] System.getProperty(os.arch) => aarch64
+[SERIAL] Build.getSerial() => R58NB0CH28D
+[KEYSTORE] KeyStore.getInstance(AndroidKeyStore)
+[KEYSTORE] KeyStore.getInstance(AndroidKeyStore)
+[PACKAGES] getInstalledPackages(flags=4) => 424 packages
+[PACKAGES] getInstalledPackages(flags=4) => 424 packages
+[PACKAGES] getInstalledPackages(flags=0) => 424 packages
+[PACKAGES] getInstalledPackages(flags=4) => 424 packages
+[PACKAGES] getInstalledPackages(flags=4) => 424 packages
+[IMEI] getImei(slot=2147483647) => 355203212969431
+[IMEI] getImei() => 355203212969431
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[PACKAGES] getInstalledPackages(flags=0) => 424 packages
+[PACKAGES] getInstalledApplications(flags=0) => 424 apps
+[PACKAGES] getInstalledApplications(flags=0) => 424 apps
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(upload_apk_enable) => 1
+[SETTINGS_GLOBAL] getString(install_non_market_apps) => 1
+[SETTINGS_GLOBAL] getString(verifier_verify_adb_installs) => null
+[SETTINGS_GLOBAL] getString(verifier_engprod) => null
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SYSPROP] SystemProperties.get(gsm.operator.alpha) => ,
+[NETWORK_OPERATOR_NAME] getNetworkOperatorName() =>
+[SETTINGS_GLOBAL] getString(package_verifier_user_consent) => 1
+[SETTINGS_GLOBAL] getString(upload_apk_enable) => 1
+[PACKAGES] getInstalledPackages(flags=0) => 424 packages

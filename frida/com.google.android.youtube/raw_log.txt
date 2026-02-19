@@ -1,0 +1,171 @@
+Spawned `com.google.android.youtube`. Resuming main thread!
+
+=== ПОЛНЫЙ МОНИТОРИНГ ИДЕНТИФИКАТОРОВ ===
+
+[SERIAL] Build.SERIAL = unknown
+[BUILD] FINGERPRINT = samsung/a51nsser/a51:13/TP1A.220624.014/A515FXXU8HWI1:user/release-keys
+[BUILD] MODEL = SM-A515F
+[BUILD] BRAND = samsung
+[BUILD] DEVICE = a51
+[BUILD] PRODUCT = a51nsser
+[BUILD] MANUFACTURER = samsung
+[BUILD] HARDWARE = exynos9611
+[BUILD] BOARD = exynos9611
+[BUILD] DISPLAY = TP1A.220624.014.A515FXXU8HWI1
+[BUILD] HOST = VPHLR216
+[BUILD] BOOTLOADER = A515FXXU8HWI1
+[BUILD] TAGS = release-keys
+[BUILD] TYPE = user
+[BUILD] ID = TP1A.220624.014
+[BUILD] USER = dpi
+[BUILD] SUPPORTED_ABIS = arm64-v8a, armeabi-v7a, armeabi
+[BUILD] RADIO = A515FXXU8HWI1,A515FXXU8HWI1
+[BUILD] SDK_INT = 33
+[BUILD] RELEASE = 13
+[BUILD] SECURITY_PATCH = 2023-08-01
+[BUILD] INCREMENTAL = A515FXXU8HWI1
+[BUILD] CODENAME = REL
+
+=== Все хуки установлены, ждём вызовов... ===
+
+[JAVA_PROP] System.getProperty(java.vm.version) => 2.1.0
+[LOCALE] Locale.getDefault() => en_US
+[NETWORK_COUNTRY] getNetworkCountryIso() => ru
+[SETTINGS_GLOBAL] getString(sqlite_compatibility_wal_flags) =>
+[SYSPROP] SystemProperties.get(ro.build.type) => user
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(force_resizable_activities) => 0
+[DISPLAY] getMetrics() 1080x2186 density=2.625 dpi=420 xdpi=409.4320068359375 ydpi=406.3999938964844
+[PACKAGES] getInstallerPackageName(com.google.android.youtube) => com.android.vending
+[JAVA_PROP] System.getProperty(os.arch) => aarch64
+[JAVA_PROP] System.getProperty(file.encoding) => UTF-8
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[PACKAGES] getInstallerPackageName(com.google.android.youtube) => com.android.vending
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SETTINGS_GLOBAL] getString(adb_enabled) => 1
+[ROOT_DETECT] File.exists(/system/app/Superuser.apk) => false
+[SYSPROP] SystemProperties.get(persist.sys.timezone) => Europe/Moscow
+[TIMEZONE] TimeZone.getDefault() => Europe/Moscow
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SIM_COUNTRY] getSimCountryIso() =>
+[SETTINGS_SYSTEM] getString(current_sec_active_themepackage) => null
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SETTINGS_SYSTEM] getString(current_sec_active_themepackage) => null
+[DISPLAY] getMetrics() 1080x2186 density=2.625 dpi=420 xdpi=409.4320068359375 ydpi=406.3999938964844
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[WIFI] getIpAddress() => 192.168.0.14
+[NETWORK_COUNTRY] getNetworkCountryIso() => ru
+[SIM_COUNTRY] getSimCountryIso() =>
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[PACKAGES] getInstallerPackageName(com.google.android.youtube) => com.android.vending
+[DISPLAY] getMetrics() 1080x2186 density=2.625 dpi=420 xdpi=409.4320068359375 ydpi=406.3999938964844
+[JAVA_PROP] System.getProperty(os.arch) => aarch64
+[PACKAGES] getInstallerPackageName(com.google.android.youtube) => com.android.vending
+[JAVA_PROP] System.getProperty(http.agent) => Dalvik/2.1.0 (Linux; U; Android 13; SM-A515F Build/TP1A.220624.014)
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getSSID() => <unknown ssid>
+[DISPLAY] getRealSize() 1080x2400
+[SETTINGS_GLOBAL] getString(animator_duration_scale) => null
+[JAVA_PROP] System.getProperty(http.agent) => Dalvik/2.1.0 (Linux; U; Android 13; SM-A515F Build/TP1A.220624.014)
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[SYSPROP] SystemProperties.get(ro.board.platform) => universal9611
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[SETTINGS_GLOBAL] getString(animator_duration_scale) => null
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[DISPLAY] getMetrics() 1080x2186 density=2.625 dpi=420 xdpi=409.4320068359375 ydpi=406.3999938964844
+[SIM_COUNTRY] getSimCountryIso() =>
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[WIFI] getIpAddress() => 192.168.0.14
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[WIFI] getSSID() => <unknown ssid>
+[WIFI] getIpAddress() => 192.168.0.14
+[WIFI] getIpAddress() => 192.168.0.14
+[SETTINGS_GLOBAL] getString(animator_duration_scale) => null
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400

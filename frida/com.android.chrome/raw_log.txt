@@ -1,0 +1,71 @@
+Spawned `com.android.chrome`. Resuming main thread!
+
+=== ПОЛНЫЙ МОНИТОРИНГ ИДЕНТИФИКАТОРОВ ===
+
+[SERIAL] Build.SERIAL = unknown
+[BUILD] FINGERPRINT = samsung/a51nsser/a51:13/TP1A.220624.014/A515FXXU8HWI1:user/release-keys
+[BUILD] MODEL = SM-A515F
+[BUILD] BRAND = samsung
+[BUILD] DEVICE = a51
+[BUILD] PRODUCT = a51nsser
+[BUILD] MANUFACTURER = samsung
+[BUILD] HARDWARE = exynos9611
+[BUILD] BOARD = exynos9611
+[BUILD] DISPLAY = TP1A.220624.014.A515FXXU8HWI1
+[BUILD] HOST = VPHLR216
+[BUILD] BOOTLOADER = A515FXXU8HWI1
+[BUILD] TAGS = release-keys
+[BUILD] TYPE = user
+[BUILD] ID = TP1A.220624.014
+[BUILD] USER = dpi
+[BUILD] SUPPORTED_ABIS = arm64-v8a, armeabi-v7a, armeabi
+[BUILD] RADIO = A515FXXU8HWI1,A515FXXU8HWI1
+[BUILD] SDK_INT = 33
+[BUILD] RELEASE = 13
+[BUILD] SECURITY_PATCH = 2023-08-01
+[BUILD] INCREMENTAL = A515FXXU8HWI1
+[BUILD] CODENAME = REL
+
+=== Все хуки установлены, ждём вызовов... ===
+
+[LOCALE] Locale.getDefault() => en_US
+[SYSPROP] SystemProperties.get(ro.build.type) => user
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(force_resizable_activities) => 0
+[SETTINGS_GLOBAL] getString(device_demo_mode) => null
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SETTINGS_GLOBAL] getString(render_shadows_in_compositor) => null
+[SETTINGS_GLOBAL] getString(force_resizable_activities) => 0
+[DISPLAY] getRealMetrics() 1080x2400 density=2.625 dpi=420
+[SETTINGS_GLOBAL] getString(show_angle_in_use_dialog_box) => null
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_while_hidden) => 0
+[SETTINGS_GLOBAL] getString(navigation_bar_gesture_hint) => 1
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[JAVA_PROP] System.getProperty(http.agent) => Dalvik/2.1.0 (Linux; U; Android 13; SM-A515F Build/TP1A.220624.014)
+[DISPLAY] getRealSize() 1080x2400
+[DISPLAY] getRealSize() 1080x2400
+[PACKAGES] getInstallerPackageName(com.android.chrome) => com.android.vending
+[SETTINGS_SECURE] getString(selected_search_engine) => null
+[SIM_COUNTRY] getSimCountryIso() =>
+[SYSPROP] SystemProperties.get(persist.sys.timezone) => Europe/Moscow
+[TIMEZONE] TimeZone.getDefault() => Europe/Moscow
+[SIM_COUNTRY] getSimCountryIso() =>
+[SIM_COUNTRY] getSimCountryIso() =>
